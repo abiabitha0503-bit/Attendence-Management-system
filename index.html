@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Attendence Management</title>
+    <link rel="stylesheet" href="at.css">
+</head>
+
+<body>
+    <header class="head">
+        <img src="people.png" class="pepp">
+        <h2>Student Attendence System</h2>
+        <button id="toggle"> ⏾ Dark mode</button>
+    </header>
+
+    <div class="container">
+        <div id="total">
+            <img src="blue.png" class="image">
+            <h2 id="tot">10</h2>
+            <p class="pair">Total Student</p>
+        </div>
+
+        <div id="present">
+            <img src="new.webp" class="image">
+            <h2 id="all"></h2>
+            <p class="pair">Present</p>
+
+        </div>
+
+        <div id="absent">
+            <img src="ont.png" class="image">
+
+            <h2 id="abs"></h2>
+            <p class="pair">Absent</p>
+
+
+        </div>
+        <div id="percent">
+            <img src="news.webp" class="image">
+            <h2 id="pernt"></h2>
+            <p class="pair">Percentage</p>
+
+        </div>
+
+    </div>
+
+    <input  type="text" id="namesearch"  placeholder="🔍︎  Search Student by name">
+    <button id="reset"> ↻ Reset All</button>
+    <h3 id="date"></h3>
+
+    <table border="1">
+        <tr class="heading">
+            <th class="rollno">#</th>
+            <th class="names">Student Name</th>
+            <th id="status">Status</th>
+            <th id="action">Action</th>
+        </tr>
+
+        <tr class="studentdetail">
+            <td class="studentdetail">1</td>
+            <td>Abitha</td>
+            <td class="numbs"></td>
+            <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+        </tr>
+        <tr class="studentdetail">
+            <td class="studentdetail">2</td>
+            <td>Anusiya</td>
+            <td class="numbs"></td>
+                        <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+
+        </tr>
+        <tr class="studentdetail">
+            <td class="studentdetail">3</td>
+            <td>Bharathi</td>
+            <td class="numbs"></td>
+            <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+        </tr>
+        <tr class="studentdetail">
+            <td class="studentdetail">4</td>
+            <td>Devika</td>
+            <td class="numbs"></td>
+            <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+        </tr>
+        <tr class="studentdetail">
+            <td class="studentdetail">5</td>
+            <td>Hari</td>
+            <td class="numbs"></td>
+            <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+        </tr>
+        <tr class="studentdetail">
+            <td class="studentdetail">6</td>
+            <td>Habisha</td>
+            <td class="numbs"></td>
+            <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+        </tr>
+        <tr class="studentdetail">
+            <td class="studentdetail">7</td>
+            <td>Janani</td>
+            <td class="numbs"></td>
+            <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+        </tr>
+        <tr class="studentdetail">
+            <td class="studentdetail">8</td>
+            <td>kaviya</td>
+            <td class="numbs"></td>
+            <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+        </tr>
+        <tr class="studentdetail">
+            <td class="studentdetail">9</td>
+            <td>mrinalika</td>
+            <td class="numbs"></td>
+            <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+        </tr>
+        
+        <tr class="studentdetail">
+            <td class="studentdetail">10</td>
+            <td>Sangavi</td>
+            <td class="numbs"></td>
+            <td><button class="currentpresent">Present</button> <button class="currentabsent">Absent</button></td>
+
+        </tr>
+        
+    </table>
+
+
+
+
+    <script src="add.js"></script>
+</body>
+
+</html>

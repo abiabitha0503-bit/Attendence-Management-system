@@ -1,0 +1,173 @@
+.head {
+    width: 100%;
+    height: 60px;
+    background-color: rgb(18, 18, 18);
+}
+
+h2 {
+    color: white;
+    position: relative;
+    top: -36px;
+    margin-left: 70px;
+
+
+}
+
+.pepp {
+    width: 30px;
+    height: 30px;
+    position: relative;
+    top: 13px;
+    margin-left: 20px;
+}
+
+#toggle {
+    height: 30px;
+    width: 120px;
+    position: relative;
+    margin-left: 1370px;
+    top: -86px;
+    color: white;
+    border: 1px solid rgb(248, 243, 243);
+    background-color: rgb(18, 18, 18);
+    border-radius: 5px;
+
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+#total,
+#percent,
+#absent,
+#present {
+    width: 280px;
+    height: 140px;
+    border-radius: 30px;
+}
+
+#total {
+    background-color: rgb(226, 225, 247);
+}
+
+#percent {
+    background-color: rgb(245, 247, 210);
+}
+
+#absent {
+    background-color: rgb(246, 201, 201);
+}
+
+#present {
+    background-color: rgb(219, 245, 218);
+}
+
+.pair {
+    margin-top: -35px;
+    margin-left: 120px;
+}
+
+.image {
+    width: 70px;
+    height: 70px;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+#all,#tot,#pernt,#abs {
+    position: relative;
+    margin-left: 130px;
+    margin-top: -20px;
+    color: black;
+}
+
+input {
+    margin-top: 30px;
+    padding: 20px;
+    margin-left: 30px;
+    width: 600px;
+    border-radius: 10px;
+}
+
+#reset {
+    padding: 10px;
+    margin-left: 1350px;
+    width: 130px;
+    border-radius: 5px;
+    background-color: #f33535;
+    color: white;
+    border-color: #f33535;
+    position: relative;
+    top: -40px;
+}
+
+table {
+    margin-top: 30px;
+
+    border-collapse: collapse;
+}
+
+th,
+.heading {
+    background-color: rgb(133, 165, 198);
+
+    padding: 20px;
+    height: 30px;
+    width: 1250px;
+}
+
+.rollno {
+    width: 100px;
+}
+
+.names {
+    width: 670px;
+    text-align: center;
+}
+
+#status {
+    width: 670px;
+}
+
+.currentpresent,
+.currentabsent {
+    width: 150px;
+    height: 40px;
+    margin-left: 20px;
+    border-radius: 0px;
+}
+
+.currentpresent {
+    border: 2px solid rgb(16, 241, 46);
+    background: none;
+    color: rgb(16, 241, 46);
+    border-radius: 5px;
+
+}
+
+.currentabsent {
+    border: 2px solid red;
+    background: none;
+    color: red;
+    border-radius: 5px;
+}
+.studentdetail {
+    padding: 20px;
+}
+.greenbtn{
+    background-color:rgb(16, 241, 46) ;
+    color: white;
+}
+.redbtn{
+    background-color: red;
+    color: white;
+}
+.darkmode{
+    background-color: black;
+    color: white;
+}
